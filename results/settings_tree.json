@@ -1,0 +1,90 @@
+{
+  "model": "sklearn.tree.DecisionTreeClassifier",
+  "random_state": 42,
+  "validation": "expanding window by calendar year, validation years 2016-2023, train on all earlier years",
+  "selection_rule": "fewest leaves within one standard error (across years) of the best mean validation AUC",
+  "preprocessing": "P1 Preprocessor: 1%/99% winsorisation + median imputation fitted on training rows; no scaling",
+  "grid": {
+    "max_depth": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "min_samples_leaf": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "ccp_alpha": [
+      0.0,
+      0.00025,
+      0.0005,
+      0.001,
+      0.002
+    ]
+  },
+  "chosen": {
+    "ratios": {
+      "max_depth": 3,
+      "min_samples_leaf": 400,
+      "ccp_alpha": 0.0005
+    },
+    "price": {
+      "max_depth": 2,
+      "min_samples_leaf": 400,
+      "ccp_alpha": 0.001
+    },
+    "combined": {
+      "max_depth": 2,
+      "min_samples_leaf": 200,
+      "ccp_alpha": 0.001
+    }
+  },
+  "validation_summary": {
+    "ratios": {
+      "max_depth": 3.0,
+      "min_samples_leaf": 400.0,
+      "ccp_alpha": 0.0005,
+      "mean_auc": 0.5059825368422693,
+      "se_auc": 0.007913068918451597,
+      "min_auc": 0.4668422650017343,
+      "max_auc": 0.5370498711917562,
+      "mean_leaves": 5.25,
+      "mean_logloss": 0.6962717701340095,
+      "mean_accuracy": 0.5048556361046965,
+      "auc_threshold": 0.5055980140916795
+    },
+    "price": {
+      "max_depth": 2.0,
+      "min_samples_leaf": 400.0,
+      "ccp_alpha": 0.001,
+      "mean_auc": 0.5073708160594046,
+      "se_auc": 0.011771864594231627,
+      "min_auc": 0.4494558619493584,
+      "max_auc": 0.5576696908602151,
+      "mean_leaves": 2.25,
+      "mean_logloss": 0.6946026269788396,
+      "mean_accuracy": 0.5064339386251567,
+      "auc_threshold": 0.50229544687208
+    },
+    "combined": {
+      "max_depth": 2.0,
+      "min_samples_leaf": 200.0,
+      "ccp_alpha": 0.001,
+      "mean_auc": 0.5150543016051435,
+      "se_auc": 0.009658963626862655,
+      "min_auc": 0.47286626344086014,
+      "max_auc": 0.5576696908602151,
+      "mean_leaves": 3.0,
+      "mean_logloss": 0.6937596495599245,
+      "mean_accuracy": 0.5136728360024717,
+      "auc_threshold": 0.5074245056472688
+    }
+  },
+  "final_fit_period": "2010-01 to 2023-12",
+  "test_period": "2024-01 to 2025-11, to be scored once by P3"
+}

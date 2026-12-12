@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 655" role="img" aria-label="No clear AUC advantage over logistic regression">
+<title>No clear AUC advantage over logistic regression</title>
+<rect width="100%" height="100%" fill="#f6f9fa"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="36" y="36" font-size="14" font-weight="700" text-anchor="start" fill="#05776e">EQUITY RETURNS    /    EXPANDING-WINDOW VALIDATION</text>
+<text x="36" y="77" font-size="31" font-weight="700" text-anchor="start" fill="#132f44">No clear AUC advantage over logistic regression</text>
+<text x="36" y="108" font-size="18" font-weight="400" text-anchor="start" fill="#476277">Pooled AUC difference  ·  95% paired bootstrap intervals  ·  96 calendar months  ·  2,000 draws</text>
+<line x1="358.0" x2="358.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="358.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">-0.03</text>
+<line x1="424.0" x2="424.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="424.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">-0.02</text>
+<line x1="490.0" x2="490.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="490.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">-0.01</text>
+<line x1="556" x2="556" y1="164" y2="565" stroke="#476277" stroke-width="2" stroke-linecap="round"/>
+<text x="556" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">0</text>
+<line x1="622.0" x2="622.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="622.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">+0.01</text>
+<line x1="688.0" x2="688.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="688.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">+0.02</text>
+<line x1="754.0" x2="754.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="754.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">+0.03</text>
+<line x1="820.0" x2="820.0" y1="164" y2="565" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="820.0" y="590" font-size="15" font-weight="400" text-anchor="middle" fill="#476277">+0.04</text>
+<text x="36" y="147" font-size="16" font-weight="600" text-anchor="start" fill="#476277">Features</text>
+<text x="168" y="147" font-size="16" font-weight="600" text-anchor="start" fill="#476277">Model</text>
+<text x="556" y="147" font-size="16" font-weight="600" text-anchor="middle" fill="#476277">Equal AUC</text>
+<text x="957" y="147" font-size="16" font-weight="600" text-anchor="end" fill="#476277">Difference</text>
+<text x="36" y="237" font-size="18" font-weight="700" text-anchor="start" fill="#132f44">Ratios</text>
+<text x="168" y="195" font-size="17" font-weight="600" text-anchor="start" fill="#132f44">Tree</text>
+<line x1="440.64240091007696" x2="675.309213065442" y1="189" y2="189" stroke="#132f44" stroke-width="3" stroke-linecap="round"/>
+<line x1="440.64240091007696" x2="440.64240091007696" y1="184" y2="194" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<line x1="675.309213065442" x2="675.309213065442" y1="184" y2="194" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<circle cx="561.4332126615282" cy="189" r="7" fill="#132f44"/>
+<text x="957" y="195" font-size="18" font-weight="600" text-anchor="end" fill="#132f44">+0.0008</text>
+<text x="168" y="237" font-size="17" font-weight="600" text-anchor="start" fill="#05776e">Forest</text>
+<line x1="415.87338330517565" x2="645.7384660625062" y1="231" y2="231" stroke="#05776e" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.87338330517565" x2="415.87338330517565" y1="226" y2="236" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<line x1="645.7384660625062" x2="645.7384660625062" y1="226" y2="236" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="531.289996607761" cy="231" r="7" fill="#05776e"/>
+<text x="957" y="237" font-size="18" font-weight="600" text-anchor="end" fill="#05776e">-0.0037</text>
+<text x="168" y="279" font-size="17" font-weight="600" text-anchor="start" fill="#be532b">Boosting</text>
+<line x1="502.0313374848889" x2="689.1294313082919" y1="273" y2="273" stroke="#be532b" stroke-width="3" stroke-linecap="round"/>
+<line x1="502.0313374848889" x2="502.0313374848889" y1="268" y2="278" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<line x1="689.1294313082919" x2="689.1294313082919" y1="268" y2="278" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="594.3265598995049" cy="273" r="7" fill="#be532b"/>
+<text x="957" y="279" font-size="18" font-weight="600" text-anchor="end" fill="#be532b">+0.0058</text>
+<text x="36" y="384" font-size="18" font-weight="700" text-anchor="start" fill="#132f44">Price</text>
+<line x1="36" x2="964" y1="304" y2="304" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="168" y="342" font-size="17" font-weight="600" text-anchor="start" fill="#132f44">Tree</text>
+<line x1="403.88463766989935" x2="567.4664313307899" y1="336" y2="336" stroke="#132f44" stroke-width="3" stroke-linecap="round"/>
+<line x1="403.88463766989935" x2="403.88463766989935" y1="331" y2="341" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<line x1="567.4664313307899" x2="567.4664313307899" y1="331" y2="341" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<circle cx="485.1878571125689" cy="336" r="7" fill="#132f44"/>
+<text x="957" y="342" font-size="18" font-weight="600" text-anchor="end" fill="#132f44">-0.0107</text>
+<text x="168" y="384" font-size="17" font-weight="600" text-anchor="start" fill="#05776e">Forest</text>
+<line x1="443.9568238705491" x2="586.865000738022" y1="378" y2="378" stroke="#05776e" stroke-width="3" stroke-linecap="round"/>
+<line x1="443.9568238705491" x2="443.9568238705491" y1="373" y2="383" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<line x1="586.865000738022" x2="586.865000738022" y1="373" y2="383" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="513.4030296926846" cy="378" r="7" fill="#05776e"/>
+<text x="957" y="384" font-size="18" font-weight="600" text-anchor="end" fill="#05776e">-0.0065</text>
+<text x="168" y="426" font-size="17" font-weight="600" text-anchor="start" fill="#be532b">Boosting</text>
+<line x1="394.0714583265781" x2="594.7490934545158" y1="420" y2="420" stroke="#be532b" stroke-width="3" stroke-linecap="round"/>
+<line x1="394.0714583265781" x2="394.0714583265781" y1="415" y2="425" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<line x1="594.7490934545158" x2="594.7490934545158" y1="415" y2="425" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="494.18089904911284" cy="420" r="7" fill="#be532b"/>
+<text x="957" y="426" font-size="18" font-weight="600" text-anchor="end" fill="#be532b">-0.0094</text>
+<text x="36" y="531" font-size="18" font-weight="700" text-anchor="start" fill="#132f44">Combined</text>
+<line x1="36" x2="964" y1="451" y2="451" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="168" y="489" font-size="17" font-weight="600" text-anchor="start" fill="#132f44">Tree</text>
+<line x1="490.22403650246366" x2="811.7427195200253" y1="483" y2="483" stroke="#132f44" stroke-width="3" stroke-linecap="round"/>
+<line x1="490.22403650246366" x2="490.22403650246366" y1="478" y2="488" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<line x1="811.7427195200253" x2="811.7427195200253" y1="478" y2="488" stroke="#132f44" stroke-width="2" stroke-linecap="round"/>
+<circle cx="652.8806316453406" cy="483" r="7" fill="#132f44"/>
+<text x="957" y="489" font-size="18" font-weight="600" text-anchor="end" fill="#132f44">+0.0147</text>
+<text x="168" y="531" font-size="17" font-weight="600" text-anchor="start" fill="#05776e">Forest</text>
+<line x1="490.42962714031444" x2="683.642375842885" y1="525" y2="525" stroke="#05776e" stroke-width="3" stroke-linecap="round"/>
+<line x1="490.42962714031444" x2="490.42962714031444" y1="520" y2="530" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<line x1="683.642375842885" x2="683.642375842885" y1="520" y2="530" stroke="#05776e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="588.0953099657586" cy="525" r="7" fill="#05776e"/>
+<text x="957" y="531" font-size="18" font-weight="600" text-anchor="end" fill="#05776e">+0.0049</text>
+<text x="168" y="573" font-size="17" font-weight="600" text-anchor="start" fill="#be532b">Boosting</text>
+<line x1="523.911883162906" x2="733.8382718871733" y1="567" y2="567" stroke="#be532b" stroke-width="3" stroke-linecap="round"/>
+<line x1="523.911883162906" x2="523.911883162906" y1="562" y2="572" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<line x1="733.8382718871733" x2="733.8382718871733" y1="562" y2="572" stroke="#be532b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="632.6166797409171" cy="567" r="7" fill="#be532b"/>
+<text x="957" y="573" font-size="18" font-weight="600" text-anchor="end" fill="#be532b">+0.0116</text>
+<line x1="36" x2="964" y1="608" y2="608" stroke="#dbe4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="36" y="636" font-size="16" font-weight="400" text-anchor="start" fill="#476277">Source  /  Archived out-of-fold predictions, 2016–2023.  Each comparison uses the same feature set.</text>
+</g></svg>

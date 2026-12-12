@@ -1,0 +1,93 @@
+{
+  "model": "sklearn.ensemble.RandomForestClassifier",
+  "random_state": 42,
+  "validation": "expanding window by calendar year, validation years 2016-2023, train on all earlier years",
+  "selection_rule": "fewest mean leaves per tree within one standard error (across years) of the best mean validation AUC; n_estimators fixed by convergence curve",
+  "preprocessing": "P1 Preprocessor: 1%/99% winsorisation + median imputation fitted on training rows; no scaling",
+  "grid": {
+    "max_depth": [
+      3,
+      5,
+      8,
+      null
+    ],
+    "min_samples_leaf": [
+      20,
+      50,
+      100,
+      200
+    ],
+    "max_features": [
+      "sqrt",
+      0.33
+    ],
+    "n_estimators_grid": 200,
+    "n_estimators_final": 300
+  },
+  "chosen": {
+    "ratios": {
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": "sqrt",
+      "n_estimators": 300
+    },
+    "price": {
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": 0.33,
+      "n_estimators": 300
+    },
+    "combined": {
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": "sqrt",
+      "n_estimators": 300
+    }
+  },
+  "validation_summary": {
+    "ratios": {
+      "config_id": 6,
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": "sqrt",
+      "mean_auc": 0.503991660873139,
+      "se_auc": 0.017414558888278246,
+      "min_auc": 0.43489233310931896,
+      "max_auc": 0.5502317148297491,
+      "mean_leaves_per_tree": 6.461875,
+      "mean_logloss": 0.6941595312981225,
+      "mean_accuracy": 0.5020244313834044,
+      "auc_threshold": 0.4896676958585096
+    },
+    "price": {
+      "config_id": 7,
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": 0.33,
+      "mean_auc": 0.5109378609410506,
+      "se_auc": 0.012517758662643116,
+      "min_auc": 0.44117455775234127,
+      "max_auc": 0.5551670306899641,
+      "mean_leaves_per_tree": 6.0625,
+      "mean_logloss": 0.6932964950605589,
+      "mean_accuracy": 0.5062608427711677,
+      "auc_threshold": 0.49842010227840755
+    },
+    "combined": {
+      "config_id": 6,
+      "max_depth": 3,
+      "min_samples_leaf": 200,
+      "max_features": "sqrt",
+      "mean_auc": 0.5093679344646072,
+      "se_auc": 0.015512796080109028,
+      "min_auc": 0.4419441553936872,
+      "max_auc": 0.5579427083333333,
+      "mean_leaves_per_tree": 6.500625,
+      "mean_logloss": 0.6937307621612259,
+      "mean_accuracy": 0.5093770723918429,
+      "auc_threshold": 0.4969033204264823
+    }
+  },
+  "final_fit_period": "2010-01 to 2023-12",
+  "test_period": "2024-01 to 2025-11, to be scored once by P3"
+}

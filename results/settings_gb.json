@@ -1,0 +1,43 @@
+{
+  "model": "sklearn.ensemble.HistGradientBoostingClassifier",
+  "fixed": {
+    "learning_rate": 0.03,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "grid": {
+    "max_leaf_nodes": [
+      4,
+      8,
+      16
+    ],
+    "min_samples_leaf": [
+      50,
+      100
+    ],
+    "rounds": [
+      50,
+      100,
+      200,
+      300
+    ]
+  },
+  "chosen": {
+    "ratios": {
+      "max_leaf_nodes": 8,
+      "min_samples_leaf": 100,
+      "max_iter": 50
+    },
+    "price": {
+      "max_leaf_nodes": 4,
+      "min_samples_leaf": 50,
+      "max_iter": 50
+    },
+    "combined": {
+      "max_leaf_nodes": 4,
+      "min_samples_leaf": 100,
+      "max_iter": 50
+    }
+  }
+}
